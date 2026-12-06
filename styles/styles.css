@@ -114,6 +114,13 @@ h1::after {
        border-bottom: 2px solid #650000;
 }
 
+h4 {
+       color: #39b52c;
+       text-shadow: 0 0 5px #0e7303,
+                    0 0 8px #0e7303,
+                    0 0 15px #0e7303;
+}
+
 /* Sets position of page elements behind everything to enable proper view of all page elements */
 
 nav, main, footer {
@@ -241,6 +248,17 @@ footer {
 }
 
 /* Changes website when viewed on smaller screens to keep all elements visible and usable */
+
+/* Green glowing border around all images */
+
+img {
+    border: 2px solid #0e7303;
+    border-radius: 8px;
+    box-shadow: 
+        0 0 5px #0e7303,
+        0 0 10px #0e7303,
+        0 0 15px #39b52c;
+}
 
 @media screen and (max-width: 700px) {
        h1 {
