@@ -1,5 +1,10 @@
 #countdown {
     background-color: #4b0000;
+    border: 2px solid #39b52c;
+    box-shadow: 0 0 5px #39b52c,
+            0 0 10px #0e7303,
+            0 0 20px #0e7303,
+            0 0 35px rgba(57, 181, 44, 0.4);
     color: #39b52c;
     text-shadow: 0 0 5px #0e7303,
                  0 0 8px #0e7303,
