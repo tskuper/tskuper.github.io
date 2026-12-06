@@ -247,8 +247,6 @@ footer {
        text-align: center;
 }
 
-/* Changes website when viewed on smaller screens to keep all elements visible and usable */
-
 /* Green glowing border around all images */
 
 img {
@@ -260,6 +258,8 @@ img {
         0 0 20px #0e7303,
         0 0 30px #0e7303;
 }
+
+/* Changes website when viewed on smaller screens to keep all elements visible and usable */
 
 @media screen and (max-width: 700px) {
        h1 {
