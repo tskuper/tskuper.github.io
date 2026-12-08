@@ -6,6 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Contact Page">
 <link href="styles/styles.css" rel="stylesheet">
+<link href="styles/mapstyles.css" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="scripts/mapapi.js"></script>
+
 
 </head>
 <body>
@@ -33,13 +38,34 @@
     Can you last the night?
   </p>
   
+<div id="map"></div>
+<script>
+  // 1. Choose the location (Salem, Massachusetts)
+var lat = 42.5206;
+var lon = -70.8922;
+
+// 2. Create the map (13 is the starting zoom level)
+var map = L.map('map').setView([lat, lon], 17
+);
+
+// 3. Display the map using Esri street-map tiles
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 19,
+    attribution: 'Tiles &copy; Esri'
+}).addTo(map);
+
+// 4. Add a marker and a popup
+L.marker([lat, lon]).addTo(map)
+    .bindPopup('<b>The House of Horrors</b><br>Salem, Massachusetts');
+</script>
+
 <ul>
   <li>Tyler Kuper</li>
   <li>Phone Number: (123) 456-7890</li>
   <li><a href="mailto:tskuper@amarillocollege.com">tskuper@amarillocollege.com</a></li>
   <li>Address: House of Nightmares Hotel
-            <p>666 Shadow Creek Road</p>
-            <p>Ravenwood, TX 79999</p>
+            <p>51 Charter St.</p>
+            <p>Salem, MA 01970</p>
             <p>United States</p>
           </li>
 </ul>
